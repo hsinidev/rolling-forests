@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Rolling Forests
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Rolling%20Forests&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Rolling Forests Header Banner" />
+
+  <h1>🚀 Rolling Forests</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge" alt="Language: JavaScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/rolling-forests"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Rolling Forests** delivers a fast, responsive, and cross-platform browser experience built with **JavaScript** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `JavaScript`
@@ -32,80 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Rolling Forests - Play Online for Free
-
-## Overview
-Play Rolling Forests online for free. Unblocked and available on all devices. Experience the best Rolling Forests gameplay now!
-
-### Game Details & Guide
-Rolling Forests
-
-
-
-
-About the Game
-
-
-
-Rolling Forests is a browser-based game created by Alex Pothier, released in 2020. The game challenges players to navigate a forest filled with rolling boulders and avoid being crushed.
-
-
-
-How to Play
-
-
-
-In Rolling Forests, you control a character that must move left or right along the top of the screen while avoiding obstacles such as trees, rocks, and falling debris. Your goal is to reach the end of each level without crashing into anything.
-
-
-The game has two main mechanics: rolling and movement. You can roll your character to change direction or avoid obstacles, but you must do so quickly enough to avoid crashing.
-
-
-Controls:
-• Left and right arrow keys for left-right movement
-• Space bar for rolling
-
-
-Tips and Tricks for Success
-
-
-
-To succeed in Rolling Forests, focus on mastering the art of rolling. Practice using your space bar to quickly change direction without crashing.
-
-• Avoid obstacles by keeping a safe distance from them
-• Use your left and right arrow keys to navigate through the forest
-• Keep an eye out for hazards such as steep slopes and hidden rocks
-
-
-Why You Should Play It:
-
-
-
-Rolling Forests offers endless hours of challenging gameplay, perfect for relaxing or improving reaction time. The game's simple controls make it accessible to players of all ages and skill levels.
-
-• Engaging gameplay with a unique mechanic that requires strategy
-• High replay value due to the numerous levels available
-• Low system requirements, making it suitable for browsers on various devices
-
-## Technical Specifications
-- **Technology**: Three.js (3D)
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
